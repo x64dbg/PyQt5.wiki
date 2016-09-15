@@ -1,1 +1,17 @@
 This page will explain common problems and what to do when things don't work.
+
+## Error 1
+
+`This application failed to start because it could not find or lload the Qt platform plugin "windows"
+Reinstalling the application may fix this problem`
+
+This is because it fails to find qwindow.dll correct in plugins\platform folder, or finds another qwindow.dll before it reaches the correct file.
+
+Fix is to add this to user var(not system var) 
+
+`QT_QPA_PLATFORM_PLUGIN_PATH=C:\Python27\lib\site-packages\PyQt5\plugins\platforms`
+
+like this
+
+![envar](https://cloud.githubusercontent.com/assets/3592375/18566451/3e4b67ee-7b94-11e6-9009-b15ed38a6502.png)
+

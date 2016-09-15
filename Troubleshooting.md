@@ -11,7 +11,11 @@ Fix is to add this to user var(not system var)
 
 `QT_QPA_PLATFORM_PLUGIN_PATH=C:\Python27\lib\site-packages\PyQt5\plugins\platforms`
 
-Where C:\Python27\lib\site-packages\PyQt5\plugins\platforms can be the any folder where you installed PyQt5 
+Where 
+
+C:\Python27\lib\site-packages\PyQt5\plugins\platforms 
+
+can be the any folder where you installed PyQt5 
 
 like this
 

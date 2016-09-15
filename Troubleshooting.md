@@ -2,10 +2,10 @@ This page will explain common problems and what to do when things don't work.
 
 ## Error 1
 
-`This application failed to start because it could not find or lload the Qt platform plugin "windows"
+`This application failed to start because it could not find or load the Qt platform plugin "windows"
 Reinstalling the application may fix this problem`
 
-This is because it fails to find qwindow.dll correct in plugins\platform folder, or finds another qwindow.dll before it reaches the correct file.
+This is because it fails to find qwindows.dll correct in plugins\platform folder, or finds another qwindows.dll before it reaches the correct file.
 
 Fix is to add this to user var(not system var) 
 
